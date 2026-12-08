@@ -1,0 +1,2 @@
+[console_scripts]
+solitaire = solitaire.cli:main

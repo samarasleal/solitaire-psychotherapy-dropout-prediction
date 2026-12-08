@@ -1,0 +1,16 @@
+LICENSE
+pyproject.toml
+src/solitaire/__init__.py
+src/solitaire/baseline.py
+src/solitaire/data.py
+src/solitaire/metrics.py
+src/solitaire/models.py
+src/solitaire/neural.py
+src/solitaire/preparation.py
+src/solitaire/warning.py
+src/solitaire_cbms.egg-info/PKG-INFO
+src/solitaire_cbms.egg-info/SOURCES.txt
+src/solitaire_cbms.egg-info/dependency_links.txt
+src/solitaire_cbms.egg-info/entry_points.txt
+src/solitaire_cbms.egg-info/requires.txt
+src/solitaire_cbms.egg-info/top_level.txt

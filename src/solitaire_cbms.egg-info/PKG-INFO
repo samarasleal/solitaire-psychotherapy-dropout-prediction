@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: solitaire-cbms
+Version: 0.1.0
+Summary: SOLITAIRE psychotherapy dropout research experiments
+Requires-Python: <3.14,>=3.11
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy<3,>=1.26
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: openpyxl<4,>=3.1
+Requires-Dist: torch<3,>=2.6
+Requires-Dist: scikit-learn<2,>=1.7
+Requires-Dist: matplotlib<4,>=3.9
+Dynamic: license-file
